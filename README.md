@@ -1,4 +1,4 @@
-# 🧭 MJU Navi (Dingji Navi)
+# 🧭 MJU Navi (DDingji Navi)
 
 An unofficial building & classroom navigation web service for Myongji University (Natural Science Campus).
 
