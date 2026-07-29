@@ -1,4 +1,4 @@
-# 🧭 Mjingi Navi (띵지네비)
+# 🧭 DDingji Navi (띵지네비)
 
 An unofficial building & classroom navigation web service for Myongji University (Natural Science Campus).  
 🔗 **Live Service:** [https://min-8542.github.io/-/](https://min-8542.github.io/-/)
