@@ -17,11 +17,11 @@ An unofficial building & classroom navigation web service for Myongji University
 
 | 1. Main / Search | 2. Building & Room Details | 3. Route Search |
 | :---: | :---: | :---: |
-| <img src="https://github.com/user-attachments/assets/962c2d84-77aa-4076-ae5c-9bfad3956899" width="220" alt="Main and Search Screen"> | <img src="https://github.com/user-attachments/assets/a54053fb-fe1d-43d5-9b85-fbd684cad680" width="220" alt="Building Details Screen"> | <img src="https://github.com/user-attachments/assets/0f832867-6702-4b00-8b3d-637b8fd8da97" width="220" alt="Route Search Screen"> |
+| <img src="https://github.com/user-attachments/assets/0eca6b4c-5a32-493a-832a-8d3a06544965" width="220" alt="Main and Search Screen"> | <img src="https://github.com/user-attachments/assets/eb18259c-73f4-43c6-9dd2-e8fa78ca8785" width="220" alt="Building Details Screen"> | <img src="https://github.com/user-attachments/assets/8e494577-b992-4d87-9199-ff69cf0467ba" width="220" alt="Route Search Screen"> |
 
 | 4. Route Result | 5. Building Info | 6. Amenities Info |
 | :---: | :---: | :---: |
-| <img src="https://github.com/user-attachments/assets/190476ac-98b9-4049-9274-2eada7fc7c73" width="220" alt="Route Result Screen"> | <img src="https://github.com/user-attachments/assets/3ea5b036-6267-421b-ab9c-2a26abf52940" width="220" alt="Building Info Screen"> | <img src="https://github.com/user-attachments/assets/baf27dc3-cad9-41b6-9864-34d3d4e4cae8" width="220" alt="Amenities Info Screen"> |
+| <img src="https://github.com/user-attachments/assets/e83b4b76-bc65-454b-aa66-9036413aaf34" width="220" alt="Route Result Screen"> | <img src="https://github.com/user-attachments/assets/32dfb15d-26c8-4263-87ea-528df2cf3935" width="220" alt="Building Info Screen"> | <img src="https://github.com/user-attachments/assets/cb2916c6-a4e7-43be-99fe-0fcfeac7363b" width="220" alt="Amenities Info Screen"> |
 
 ---
 
