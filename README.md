@@ -1,7 +1,7 @@
 # 🧭 DDingji Navi (띵지네비)
 A practical service used by roughly 1 in 6 students at Myongji University's Yongin Campus. (As of September 21, 2026)
 
-An unofficial building & classroom navigation web service for Myongji University (Yongin Campus).  
+An unofficial building & classroom navigation web service for Myongji Univ (Yongin Campus).  
 🔗 **Live Service:** [https://min-8542.github.io/campus-navi-eng/]
 ---
 
